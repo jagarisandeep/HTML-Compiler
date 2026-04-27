@@ -1,0 +1,41 @@
+#outputArea{
+border: 1px solid rgb(0, 255, 38);
+width: 100%;
+max-width: 950px;
+height: 600px;
+
+}
+#inputArea{
+    border: 1px solid rgb(0, 255, 38);
+    width: 98%;
+    max-width: 950px;
+    height: 596px;
+    background-color: transparent;
+}
+
+#sub-main{
+display: flex;
+gap: 10px;
+}
+h2{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+#main{
+    background-image: linear-gradient(
+    aqua,
+    rgb(175, 208, 11),
+    rgb(241, 14, 181)
+    );
+    padding: 15px;
+    border-radius: 15px;
+}
+button{
+    padding: 10px;
+    width: 100%;
+    background-color: rgb(12, 215, 114);
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-width: 0px;
+    border-radius: 10px;
+}
